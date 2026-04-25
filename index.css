@@ -1,0 +1,134 @@
+/* ----------------- */
+/* CUSTOM PROPERTIES */
+/* ----------------- */
+:root{
+    --bg-clr: 185, 75%, 39%;
+    --bg-clr-card: 0, 0%, 100%;
+    --clr-number: 240, 1%, 49%;
+    --clr-border: 0, 0%, 92%
+}
+/* ----------------- */
+/* RESET             */
+/* ----------------- */
+/* margin,border and box-sizing */
+*,
+*::before,
+*::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.res-image{
+    width: 100%;
+    height: 40%;
+}
+
+.container{
+    display:grid;
+
+    padding: 2em;
+
+    background-color: hsl(var(--bg-clr));
+    background-image: url(images/bg-pattern-top.svg),url(images/bg-pattern-bottom.svg);
+    background-repeat: no-repeat;
+    background-position: right 50vw bottom 50vh, left 50vw top 50vh;
+    background-size: cover;
+    
+    min-width: 100vw;
+    min-height: 100vh;
+}
+
+.card{
+    min-width: 250px;
+    width: 100%;
+    
+    align-self: center;
+    justify-self: center;
+    border-radius: 16px;
+    background-color: hsl(var(--bg-clr-card));
+  
+    text-align: center;
+    margin-inline: auto;
+    
+}
+
+.card-bg{
+    background-image: url(images/bg-pattern-card.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border:1px solid red;
+    border-radius: 16px 16px 0 0;
+    height: 100%;
+    width: 100%;
+    margin-top: 0;
+    
+}
+
+.image{
+    display: grid;
+    align-self: center;
+    margin-top: 5rem;
+    position: relative;
+    top: -10px;
+    right:auto;
+}
+
+.image img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-inline: auto;
+    border: 6px solid hsl(var(--bg-clr-card));
+}
+
+.about{
+    display: flex;
+    flex-flow: column;
+    gap:0.2rem;
+    margin-top: 0.8rem;
+}
+
+.status{
+    display: flex;
+    justify-self: center;
+    margin: 0.8rem 0;
+    gap: 2em;
+}
+
+span.number{
+    margin-left: 0.5em;
+}
+
+.text-clr{
+    color: hsl(var(--clr-number));
+}
+
+hr{
+    border-top: 1px solid hsl(var(--clr-border));
+    margin-top: 1rem;
+}
+
+.status{
+    margin: 1rem 0;
+}
+
+.fs-1{
+    font-size: clamp(0.8rem,3vw + 0.01rem,1rem);   
+}
+@media screen and (min-width: 600px){
+    .container{
+        /* background-position: left -40vw top -40vh,right -40vw bottom -40vh; */  /*collapse inside(bcoz of negative values)*/
+        background-size: contain;
+    }
+
+    .card{
+        max-width: 500px;
+        width:100%;
+    }
+
+}
+
+
+
